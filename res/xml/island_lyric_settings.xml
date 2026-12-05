@@ -9,6 +9,12 @@
             android:title="启用灵动岛歌词"
             android:summary="播放音乐时在胶囊右侧实时匹配并显示双语歌词" />
 
+        <Preference
+            android:key="island_lyric_apps"
+            android:title="选择显示歌词的应用"
+            android:summary="仅勾选的播放器会渲染灵动岛歌词，避免视频应用字幕误上岛"
+            android:fragment="com.android.settings.island.IslandLyricAppsFragment" />
+
         <SwitchPreference
             android:key="island_lyric_trans"
             android:title="显示双语翻译"
@@ -21,6 +27,17 @@
     </PreferenceCategory>
 
     <PreferenceCategory android:title="横幅与排版">
+        <androidx.preference.ListPreference
+            android:key="island_lyric_trans_gravity"
+            android:title="翻译对齐方式"
+            android:summary="居中对齐" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="island_lyric_trans_offset_x"
+            android:title="翻译水平位置微调"
+            android:summary="0 dp（负值左移，正值右移）"
+            android:max="80" />
+
         <SwitchPreference
             android:key="island_lyric_dynamic_width"
             android:title="动态调节横幅宽度"
