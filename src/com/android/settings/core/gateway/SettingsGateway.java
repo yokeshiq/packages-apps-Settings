@@ -270,6 +270,7 @@ public class SettingsGateway {
             DisplaySettings.class.getName(),
             IslandFragment.class.getName(),
         com.android.settings.island.IslandNotificationAppsFragment.class.getName(),
+        com.android.settings.island.IslandLyricSettingsFragment.class.getName(),
             MyDeviceInfoFragment.class.getName(),
             ModuleLicensesDashboard.class.getName(),
             ManageApplications.class.getName(),

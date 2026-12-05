@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="灵动岛歌词">
+
+    <PreferenceCategory android:title="基础设置">
+        <SwitchPreference
+            android:key="island_lyric_on"
+            android:title="启用灵动岛歌词"
+            android:summary="播放音乐时在胶囊右侧实时匹配并显示双语歌词" />
+
+        <SwitchPreference
+            android:key="island_lyric_trans"
+            android:title="显示双语翻译"
+            android:summary="外文歌曲同时在原词下方显示中文翻译" />
+
+        <SwitchPreference
+            android:key="island_lyric_tint"
+            android:title="专辑封面主题取色"
+            android:summary="自动提取封面主色调应用到歌名、歌词与右侧律动波形" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="横幅与排版">
+        <SwitchPreference
+            android:key="island_lyric_dynamic_width"
+            android:title="动态调节横幅宽度"
+            android:summary="根据当前歌词长短，以挖孔为中心平滑伸缩胶囊宽度" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="island_lyric_max_width"
+            android:title="横幅最大宽度"
+            android:summary="260 dp"
+            android:max="160" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="island_lyric_size"
+            android:title="歌词字号"
+            android:summary="11 sp"
+            android:max="5" />
+
+        <SwitchPreference
+            android:key="island_lyric_marquee"
+            android:title="长歌词跑马灯滚动"
+            android:summary="开启后超长歌词横向滚动（默认关闭以减少切换停顿）" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="同步校准">
+        <com.android.settingslib.widget.SliderPreference
+            android:key="island_lyric_offset"
+            android:title="歌词时间偏移"
+            android:summary="+150 ms（正值提前，负值延后）"
+            android:max="40" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -22,10 +22,11 @@
             android:title="@string/island_switch_media"
             android:summary="@string/island_switch_media_summary" />
 
-    <SwitchPreference
-        android:key="island_switch_lyric"
-        android:title="灵动岛歌词"
-        android:summary="播放音乐时在胶囊右侧实时显示歌词（免开状态栏歌词自动匹配）" />
+        <Preference
+            android:key="island_lyric_settings"
+            android:title="灵动岛歌词"
+            android:summary="动态宽度、双语翻译、封面取色、字号与时间偏移设置"
+            android:fragment="com.android.settings.island.IslandLyricSettingsFragment" />
 
         <SwitchPreference
             android:key="island_switch_sms"
